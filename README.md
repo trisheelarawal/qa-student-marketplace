@@ -11,7 +11,7 @@ This project demonstrates manual testing of a student marketplace web applicatio
 * Performed functional and UI testing
 * Identified an edge case bug related to improper input validation (spaces input)
 
-## 🛠 Tools Used
+##  Tools Used
 
 * Manual Testing
 * Excel (Test Case Design & Bug Reporting)
